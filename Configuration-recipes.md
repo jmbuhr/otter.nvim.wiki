@@ -1,0 +1,1 @@
+Community collection of tricks and configurations.
