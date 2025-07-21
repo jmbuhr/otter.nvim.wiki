@@ -4,6 +4,7 @@ Community collection of tricks and configurations.
 
 > [!NOTE] 
 > This only works in versions < 2.13.0
+> Version 2.13.0 removed extensions.lua file
 
 ``` lua
 -- This code will run whenever you enter insert mode...
