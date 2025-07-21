@@ -2,6 +2,9 @@ Community collection of tricks and configurations.
 
 ## Automatically enable otter when entering a region with an injected language
 
+> [!NOTE] 
+> This only works in versions < 2.13.0
+
 ``` lua
 -- This code will run whenever you enter insert mode...
 vim.api.nvim_create_autocmd("InsertEnter", {
